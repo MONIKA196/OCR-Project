@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css') }}">
+</head>
+<body>
+
+<div class="profile-container">
+
+    <!-- Avatar -->
+    <div class="avatar">
+        <span>{{ user.name[0] }}</span>
+    </div>
+
+    <h2>My Profile</h2>
+
+    <form method="post" action="/update-profile">
+
+        <label>Name</label>
+        <input type="text" name="name" value="{{ user.name }}" readonly>
+
+        <label>Email</label>
+        <input type="email" name="email" value="{{ user.email }}" readonly>
+
+        <!-- PHONE FIELD -->
+        <div class="form-group">
+            <label>Phone</label>
+            <input type="text" name="phone" value="{{ user.phone }}">
+        </div>
+
+        <div class="btn-group">
+            <button type="button" id="editBtn" class="btn edit">Edit</button>
+            <button type="submit" class="btn save">Save</button>
+            <a href="/home" class="btn back">Back</a>
+        </div>
+
+    </form>
+
+</div>
+
+<script>
+    const editBtn = document.getElementById("editBtn");
+    const inputs = document.querySelectorAll("input");
+
+    editBtn.addEventListener("click", () => {
+        inputs.forEach(input => {
+            if (input.name !== "email") {
+                input.removeAttribute("readonly");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

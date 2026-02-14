@@ -1,0 +1,6 @@
+flask
+flask-mysql
+flask-session
+pytesseract
+pillow
+werkzeug

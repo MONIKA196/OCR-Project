@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OCR Section</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h3>OCR AI</h3>
+    <div>
+        <a href="/home">Home</a>
+        <a href="/profile">Profile</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<div class="card page">
+    <h2>OCR – Important Points Generator</h2>
+
+    <input type="file" id="imageInput" accept="image/*">
+
+    <button onclick="runOCR()">Generate Important Points</button>
+
+    <h3>Extracted Text</h3>
+    <pre id="fullText">No text extracted yet.</pre>
+
+    <h3>Important Points</h3>
+    <ul id="points"></ul>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@2/dist/tesseract.min.js"></script>
+<script src="/static/js/ocr.js"></script>
+
+</body>
+</html>

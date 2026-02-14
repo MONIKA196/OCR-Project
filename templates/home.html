@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | OCR AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h3>OCR AI</h3>
+    <div>
+        <a href="/home">Home</a>
+        <a href="/ocr">OCR</a>
+        <a href="/profile">Profile</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<!-- MAIN CONTAINER -->
+<div class="page">
+
+    <!-- WELCOME CARD -->
+    
+        <h1 >Welcome {{ name }} !</h1>
+        
+
+    <!-- FEATURES SECTION -->
+    <h3 class="section-title">✨ Website Features</h3>
+
+    <div class="card-grid">
+
+        <div class="feature-card">
+            <h4>🔐 Secure Authentication</h4>
+            <p>
+                User-friendly login and registration system with encrypted passwords
+                and session management.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h4>🖼️ Image to Text (OCR)</h4>
+            <p>
+                Upload images and extract readable text accurately using
+                Optical Character Recognition.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h4>🧠 AI Key Points Generator</h4>
+            <p>
+                Automatically generates important points from extracted text,
+                saving time and effort.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h4>👤 Profile Management</h4>
+            <p>
+                View and update personal profile details securely in one place.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h4>📂 File Upload Support</h4>
+            <p>
+                Supports image uploads with proper validation and storage handling.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h4>⚡ Fast & Responsive</h4>
+            <p>
+                Clean UI with smooth performance across desktop and mobile devices.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- USE CASE SECTION -->
+    
+
+</div>
+
+</body>
+</html>
